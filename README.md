@@ -1,16 +1,34 @@
-## Hi there 👋
+Hi, I'm Shailaja Chakali! 👋
 
-<!--
-**ammu-developer/ammu-developer** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 B.Tech Computer Science Engineering Student
 
-Here are some ideas to get you started:
+💻 Aspiring Software Developer
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🌱 Currently learning Python, Full-Stack Development and Artificial Intelligence.
+
+🚀 Interested in building real-world projects and improving my coding skills.
+
+🛠️ Technical Skills
+
+- Python
+- HTML
+- CSS
+- JavaScript
+- SQL
+- Git & GitHub
+
+📌 My Projects
+
+- Student Marks Calculator
+- Student Attendance Management
+- More projects coming soon!
+
+🎯 Career Goal
+
+To become a skilled software developer and build innovative technology solutions.
+
+🤝 Connect With Me
+
+- GitHub: https://github.com/ammu-developer
+
+⭐ Thanks for visiting my profile!
